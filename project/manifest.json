@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SecurePass",
+  "version": "1.0",
+  "description": "A secure password generator Chrome extension.",
+
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Password Manager"
+  },
+
+  "icons": {
+    "16": "images/lock.png",
+    "48": "images/lock.png",
+    "128": "images/lock.png"
+  }
+}

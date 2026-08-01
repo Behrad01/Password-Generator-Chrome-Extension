@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Password Generator</h1>
+
+    <div class="slider">
+        <input
+            type="range"
+            id="length"
+            min="8"
+            max="64"
+            value="16"
+        >
+
+        <p id="slider-value">16</p>
+    </div>
+
+
+    <div class="checkbox-body">
+        <label>
+            <input type="checkbox" id="uppercase" checked>
+            Uppercase
+        </label>
+
+        <label>
+            <input type="checkbox" id="lowercase" checked>
+            Lowercase
+        </label>
+
+        <label>
+            <input type="checkbox" id="numbers" checked>
+            Numbers
+        </label>
+
+        <label>
+            <input type="checkbox" id="symbols" checked>
+            Symbols
+        </label>
+    </div>
+
+    <button id="generate-btn">
+        Generate
+    </button>
+
+    <div class="password-body">
+        <p id="password"></p>
+
+        <button id="copy-btn">
+            <img src="images/copy_icon.png">
+        </button>
+    </div>
+
+    <div class="strength-indicator" id="strength-indicator">
+        <p id="strength-lbl">Strength:</p>
+        <p id="strength"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
